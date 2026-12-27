@@ -24,18 +24,19 @@ Celular (Telegram) → Bot Python (no Studio) → llama-server (localhost:8080) 
 
 ## Setup passo a passo
 
-### Opção A: Bootstrap automático (recomendado)
+### Opção A: Um comando (recomendado)
 
-Cole este único comando no terminal do Studio:
+No terminal do Studio, cole:
 
 ```bash
-# Copie o conteúdo de bootstrap.sh e cole no terminal
-# Ou, se já tiver o arquivo:
-chmod +x bootstrap.sh
-./bootstrap.sh
+git clone https://github.com/xWeet777x/uncensored-ai.git && cd uncensored-ai && chmod +x bootstrap.sh && ./bootstrap.sh
 ```
 
 O script vai pedir seu token e chat ID do Telegram e fazer tudo sozinho.
+
+### Opção A2: Bootstrap manual (sem git)
+
+Copie o conteúdo de `bootstrap.sh` e cole direto no terminal do Studio.
 
 ### Opção B: Passo a passo manual
 
